@@ -2419,10 +2419,10 @@
   "category": "geocoding",
   "npm": "leaflet-geosearch",
   "npm_status": "ok",
-  "npm_latest": "5.4.0",
-  "npm_published": "2026-12-02",
+  "npm_latest": "5.5.0",
+  "npm_published": "2026-12-22",
   "npm_dist_tags": {
-   "latest": "5.4.0"
+   "latest": "5.5.0"
   },
   "leaflet_range": null,
   "deprecated": false
@@ -2445,7 +2445,7 @@
   "repo": "https://github.com/OpenCageData/leaflet-opencage-geocoding",
   "author": "OpenCage",
   "demo": "https://opencagedata.com/tutorials/geocode-in-leaflet",
-  "declared_v2": false,
+  "declared_v2": true,
   "description": "Forward and reverse geocoding with <a href=\"https://opencagedata.com\">OpenCage's geocoding API</a>.",
   "id": "geocoding/leaflet-opencage-geocoding",
   "category": "geocoding",
@@ -2464,7 +2464,7 @@
   "repo": "https://github.com/OpenCageData/geosearch/tree/master/packages/leaflet-opencage-geosearch",
   "author": "OpenCage",
   "demo": "https://opencagedata.com/tutorials/leaflet-location-search",
-  "declared_v2": false,
+  "declared_v2": true,
   "description": "A plugin that uses <a href=\"https://opencagedata.com/geosearch\">OpenCage's geosearch</a> for location autosuggest.",
   "id": "geocoding/leaflet-opencage-geosearch",
   "category": "geocoding",
@@ -5564,6 +5564,25 @@
   "pkg_name": "leaflet-history"
  },
  {
+  "name": "map-track-pos",
+  "repo": "https://github.com/utilmind/map-track-pos",
+  "author": "Oleksii Kuznietsov",
+  "demo": "https://map-track-pos.utilmind.com/",
+  "declared_v2": true,
+  "description": "Save and restore the last map view using `localStorage`, the URL hash, or both. Track the center and zoom level or viewport bounds. Share links that fit the saved area on any screen.",
+  "id": "navigation/map-track-pos",
+  "category": "navigation",
+  "npm": "map-track-pos",
+  "npm_status": "ok",
+  "npm_latest": "1.3.0",
+  "npm_published": "2026-12-26",
+  "npm_dist_tags": {
+   "latest": "1.3.0"
+  },
+  "leaflet_range": "peerDependencies:^1.9.0 || ^2.0.0-beta.1",
+  "deprecated": false
+ },
+ {
   "name": "Leaflet.AnimatedMarker",
   "repo": "https://github.com/openplans/Leaflet.AnimatedMarker",
   "author": "Aaron Ogle",
@@ -5587,7 +5606,7 @@
   "repo": "https://github.com/rubenspgcavalcante/leaflet-ant-path",
   "author": "Rubens Pinheiro",
   "demo": "https://rubenspgcavalcante.github.io/leaflet-ant-path/",
-  "declared_v2": false,
+  "declared_v2": true,
   "description": "Animates a polyline with a flowing dash pattern, like ants walking.",
   "id": "overlay-animations/leaflet-antpath",
   "category": "overlay-animations",
@@ -6640,6 +6659,25 @@
    "latest": "2.1.0"
   },
   "leaflet_range": null,
+  "deprecated": false
+ },
+ {
+  "name": "leaflet-etudelocale",
+  "repo": "https://github.com/etudelocale/leaflet-etudelocale",
+  "author": "Étude Locale",
+  "demo": "https://etudelocale.github.io/leaflet-etudelocale/",
+  "declared_v2": false,
+  "description": "Isochrones of an address in mainland France, on foot, by bike, by public transport or by car, with the residents of each area, using the <a href=\"https://etudelocale.fr/en/isochrone-api/\">Étude Locale API</a>.",
+  "id": "routing/leaflet-etudelocale",
+  "category": "routing",
+  "npm": "leaflet-etudelocale",
+  "npm_status": "ok",
+  "npm_latest": "1.0.0",
+  "npm_published": "2026-12-21",
+  "npm_dist_tags": {
+   "latest": "1.0.0"
+  },
+  "leaflet_range": "peerDependencies:^1.9.0",
   "deprecated": false
  },
  {

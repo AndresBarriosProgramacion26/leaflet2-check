@@ -650,7 +650,7 @@
    "npm": "geogrid.js",
    "version": "0.1.6",
    "level": "install-failed",
-   "detail": "npm install: npm error enoent | npm error A complete log of this run can be found in: /home/runner/work/leaflet2-check/leaflet2-check/index/.cache/probe/tmp1jj7d2gx/.npm/_logs/2026-12-21T11_45_44_795Z-debug-0.log"
+   "detail": "npm install: npm error enoent | npm error A complete log of this run can be found in: /home/runner/work/leaflet2-check/leaflet2-check/index/.cache/probe/tmppj9mvrx1/.npm/_logs/2026-12-28T13_00_58_309Z-debug-0.log"
   },
   "dataviz/jquerystorymap": {
    "id": "dataviz/jquerystorymap",
@@ -1212,7 +1212,7 @@
   "geocoding/leaflet-geosearch": {
    "id": "geocoding/leaflet-geosearch",
    "npm": "leaflet-geosearch",
-   "version": "5.4.0",
+   "version": "5.5.0",
    "level": "loads",
    "detail": null,
    "esm": "ok",
@@ -2777,6 +2777,15 @@
    "level": "not-on-npm",
    "detail": "no-publicado"
   },
+  "navigation/map-track-pos": {
+   "id": "navigation/map-track-pos",
+   "npm": "map-track-pos",
+   "version": "1.3.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
   "overlay-animations/leaflet-animatedmarker": {
    "id": "overlay-animations/leaflet-animatedmarker",
    "npm": "leaflet.animatedmarker",
@@ -3316,6 +3325,15 @@
    "level": "fails",
    "detail": "TypeError: L.GeoJSON.extend is not a function",
    "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.GeoJSON.extend is not a function"
+  },
+  "routing/leaflet-etudelocale": {
+   "id": "routing/leaflet-etudelocale",
+   "npm": "leaflet-etudelocale",
+   "version": "1.0.0",
+   "level": "fails",
+   "detail": "TypeError: L.GeoJSON.extend is not a function",
+   "esm": "TypeError: L.GeoJSON.extend is not a function",
    "global": "TypeError: L.GeoJSON.extend is not a function"
   },
   "routing/leaflet-reachability": {
